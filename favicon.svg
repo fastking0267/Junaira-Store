@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest" viewBox="0 0 512 512" width="512" height="512" data-k="k21">
-  <title data-k="k22">Shop</title>
-  <rect width="512" height="512" fill="#FFFFFF" data-k="k23"/>
-  <g transform="translate(49.6 63.9) scale(0.43)" data-k="k24">
-    <defs data-k="k25">
-      <linearGradient id="gw" x1="0" y1="0" x2="1" y2="1" data-k="k26"><stop offset="0" stop-color="#C8ECF9" data-k="k27"/><stop offset="1" stop-color="#A3DFF5" data-k="k28"/></linearGradient>
-      <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1" data-k="k29"><stop offset="0" stop-color="#F6FCFE" data-k="k30"/><stop offset="1" stop-color="#EDF9FD" data-k="k31"/></linearGradient>
-      <linearGradient id="gr" x1="0" y1="0" x2="0.3" y2="1" data-k="k32"><stop offset="0" stop-color="#7FD2F1" data-k="k33"/><stop offset="1" stop-color="#23B2E7" data-k="k34"/></linearGradient>
-      <clipPath id="win" data-k="k35"><rect x="218" y="483" width="259" height="227" rx="40" data-k="k36"/></clipPath>
-    <linearGradient id="egmxgjrkw62" x1="0.1464466094067262" y1="0.14644660940672627" x2="0.8535533905932737" y2="0.8535533905932737" data-k="k53"><stop offset="0" stop-color="#c8ecf9" data-k="k54"/><stop offset="1" stop-color="#7ed2f1" data-k="k55"/></linearGradient><linearGradient id="egmxgjwn2m4" x1="0.1464466094067262" y1="0.14644660940672627" x2="0.8535533905932737" y2="0.8535533905932737" data-k="k56"><stop offset="0" stop-color="#7fd2f1" data-k="k57"/><stop offset="1" stop-color="#148cb8" data-k="k58"/></linearGradient><linearGradient id="egmxgjs3nl3" x1="0.1464466094067262" y1="0.14644660940672627" x2="0.8535533905932737" y2="0.8535533905932737" data-k="k59"><stop offset="0" stop-color="#7ed2f1" data-k="k60"/><stop offset="1" stop-color="#148cb8" data-k="k61"/></linearGradient><linearGradient id="egmxgjqyp91" x1="0.1464466094067262" y1="0.14644660940672627" x2="0.8535533905932737" y2="0.8535533905932737" data-k="k62"><stop offset="0" stop-color="#7ed4f1" data-k="k63"/><stop offset="1" stop-color="#148fb8" data-k="k64"/></linearGradient><linearGradient id="egmxgjzy4s5" x1="0.4477357683661733" y1="0.9972609476841366" x2="0.5522642316338268" y2="0.002739052315863355" data-k="k65"><stop offset="0" stop-color="#ffffff" data-k="k66"/><stop offset="1" stop-color="#ffffff" data-k="k67"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest" viewBox="0 0 512 512" width="512" height="512" data-k="k181">
+  <title data-k="k182">Shop</title>
+  <rect width="512" height="512" fill="#FFFFFF" data-k="k183" data-base="" style="fill: rgb(255, 255, 255);" data-s="100" transform="translate(0 0)  translate(256 256) rotate(0) scale(1) translate(-256 -256)"/>
+  <g transform="translate(0 0) translate(49.6 63.9) scale(0.43) translate(480 445.99999237060547) rotate(0) scale(0.88) translate(-480 -445.99999237060547)" data-k="k184" data-base="translate(49.6 63.9) scale(0.43)" data-s="88">
+    <defs data-k="k185">
+      <linearGradient id="gw" x1="0.3" y1="0" x2="0.7" y2="1" data-k="k186"><stop offset="0" stop-color="hsl(196,80%,82%)" data-k="k187"/><stop offset="1" stop-color="hsl(196,80%,62%)" data-k="k188"/></linearGradient>
+      <linearGradient id="gg" x1="0.3" y1="0" x2="0.7" y2="1" data-k="k189"><stop offset="0" stop-color="hsl(196,80%,96%)" data-k="k190"/><stop offset="1" stop-color="hsl(196,80%,80%)" data-k="k191"/></linearGradient>
+      <linearGradient id="gr" x1="0.3" y1="0" x2="0.7" y2="1" data-k="k192"><stop offset="0" stop-color="hsl(196,80%,54%)" data-k="k193"/><stop offset="1" stop-color="hsl(196,80%,30%)" data-k="k194"/></linearGradient>
+      
+      <clipPath id="win" data-k="k195"><rect x="218" y="483" width="259" height="227" rx="40" data-k="k196"/></clipPath>
+    </defs>
 
     <!-- body fill -->
-    <path d="M142.5 240V780A40 40 0 0 0 182.5 820H777.5A40 40 0 0 0 817.5 780V240Z" fill="url(#gw)" data-k="k37" data-base="" data-fillg="egmxgjrkw62" style="fill: url(&quot;#egmxgjrkw62&quot;);"/>
+    <path d="M142.5 240V780A40 40 0 0 0 182.5 820H777.5A40 40 0 0 0 817.5 780V240Z" fill="url(#gw)" stroke="hsl(196,80%,16%)" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" data-k="k197" data-base="" style="fill: rgb(255, 207, 153); stroke-width: 16; stroke: rgb(82, 44, 0);"/>
 
     <!-- window fill -->
-    <rect x="218" y="483" width="259" height="227" rx="40" fill="url(#gg)" data-k="k38" data-base="" data-fillg="egmxgjqyp91" style="fill: url(&quot;#egmxgjqyp91&quot;);"/>
-    <g clip-path="url(#win)" data-k="k39" data-base=""><path d="M340 483H390L218 655V605Z M430 483H455L218 720V695Z" fill="#FFFFFF" fill-opacity="0.75" data-k="k40" data-base="" data-fillg="egmxgjzy4s5" style="fill: rgb(255, 255, 255);"/></g>
+    <rect x="218" y="483" width="259" height="227" rx="40" fill="url(#gg)" stroke="hsl(196,80%,16%)" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" data-k="k198" data-base="" style="fill: rgb(255, 235, 214); stroke-width: 16; stroke: rgb(82, 44, 0);"/>
 
     <!-- door fill -->
-    <path d="M556 820V523A40 40 0 0 1 596 483H700A40 40 0 0 1 740 523V820Z" fill="url(#gr)" data-k="k41" data-base="" data-fillg="egmxgjwn2m4" style="fill: url(&quot;#egmxgjwn2m4&quot;);"/>
+    <path d="M556 820V523A40 40 0 0 1 596 483H700A40 40 0 0 1 740 523V820Z" fill="url(#gr)" stroke="hsl(196,80%,16%)" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" data-k="k199" data-base="" style="fill: rgb(163, 87, 0); stroke-width: 16; stroke: rgb(82, 44, 0);"/>
 
     <!-- door knob -->
-    <circle cx="690" cy="665" r="22" fill="#EDF9FD" data-k="k42" data-base=""/>
+    <circle cx="690" cy="665" r="26" fill="hsl(196,80%,16%)" data-k="k200" style="stroke-width: 16; fill: rgb(82, 44, 0); stroke: none;" data-base=""/>
 
     <!-- awning fill (single colour) -->
-    <path d="M167.5 72H792.5A40 40 0 0 1 829.6 96.9L886 235Q892 252 890 268A102 105 0 0 1 685 265A102.5 105 0 0 1 480 265A102.5 105 0 0 1 275 265A102 105 0 0 1 70 268Q68 252 74 235L130.4 96.9A40 40 0 0 1 167.5 72Z" fill="url(#gr)" data-k="k43" data-base="" data-fillg="egmxgjs3nl3" style="fill: url(&quot;#egmxgjs3nl3&quot;);"/>
+    <path d="M167.5 72H792.5A40 40 0 0 1 829.6 96.9L886 235Q892 252 890 268A102 105 0 0 1 685 265A102.5 105 0 0 1 480 265A102.5 105 0 0 1 275 265A102 105 0 0 1 70 268Q68 252 74 235L130.4 96.9A40 40 0 0 1 167.5 72Z" fill="url(#gr)" stroke="hsl(196,80%,16%)" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" data-k="k201" data-base="" style="fill: rgb(163, 87, 0); stroke-width: 16; stroke: rgb(82, 44, 0);"/>
 
   </g>
 </svg>
