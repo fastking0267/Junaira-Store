@@ -1,7 +1,21 @@
 // Network-first service worker: online hole shobsomoy notun file ane, offline hole cache theke chale.
 // HTML edit korle ei file bodlano dorkar nai.
-const CACHE = 'junaira-v3';
-const CORE_FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
+const CACHE = 'junaira-v5';
+const CORE_FILES = [
+  './',
+  './index.html',
+  './manifest.json',
+  './favicon.svg',
+  './icon-192.png',
+  './icon-512.png',
+  './icon-maskable-192.png',
+  './icon-maskable-512.png',
+  './fonts/plus-jakarta-sans-400.woff',
+  './fonts/plus-jakarta-sans-500.woff',
+  './fonts/plus-jakarta-sans-700.woff',
+  './fonts/noto-sans-bengali-400-500.woff',
+  './fonts/noto-sans-bengali-600-700.woff'
+];
 const NETWORK_TIMEOUT = 4000; // dhir net hole 4 sec por cache theke dibe
 
 self.addEventListener('install', event => {
