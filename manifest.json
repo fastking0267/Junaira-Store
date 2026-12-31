@@ -1,6 +1,9 @@
 {
   "name": "Junaira Store",
   "short_name": "Junaira",
+  "description": "Junaira Store — offline-ready grocery store management PWA.",
+  "lang": "bn",
+  "orientation": "portrait",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

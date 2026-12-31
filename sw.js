@@ -1,6 +1,6 @@
 // Network-first service worker: online hole shobsomoy notun file ane, offline hole cache theke chale.
 // HTML edit korle ei file bodlano dorkar nai.
-const CACHE = 'junaira-v5';
+const CACHE = 'junaira-v6';
 const CORE_FILES = [
   './',
   './index.html',
@@ -56,6 +56,22 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
     const isPage = request.mode === 'navigate';
+    const isStaticAsset = /\.(woff2?|png|svg|ico)$/i.test(url.pathname);
+
+    if (isStaticAsset) {
+      const cached = await cache.match(request, { ignoreSearch: true });
+      if (cached) return cached;
+      try {
+        const fresh = await fetch(request);
+        if (fresh && fresh.ok) {
+          cache.put(request, fresh.clone());
+        }
+        return fresh;
+      } catch (err) {
+        return new Response('', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+      }
+    }
+
     try {
       // HTTP cache bypass kore shobsomoy notun file anbe
       const fresh = await fetchWithTimeout(
