@@ -1,21 +1,31 @@
 <!doctype html>
 <html lang="en">
 <head>
+<!-- ==================== পেজের মূল তথ্য (Head) ==================== -->
+<!-- বাংলা ও ইংরেজি অক্ষর ঠিকমতো দেখানোর জন্য UTF-8 -->
 <meta charset="utf-8">
+<!-- মোবাইলের স্ক্রিন সাইজ অনুযায়ী অ্যাপকে ঠিকভাবে ফিট করার সেটিং -->
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- ব্রাউজার ট্যাব ও অ্যাপের শিরোনাম -->
 <title>Junaira Store</title>
+<!-- আইফোন ও হোম স্ক্রিনের জন্য অ্যাপ আইকন ও PWA ম্যানিফেস্ট -->
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="manifest.json">
+<!-- ফোনের উপরের স্ট্যাটাস বারের রঙ ও অ্যাপ মোড -->
 <meta name="theme-color" content="#FFFFFF">
 <meta name="color-scheme" content="light">
 <meta name="mobile-web-app-capable" content="yes">
+<!-- ব্রাউজার ট্যাবের ছোট আইকন (Favicon) -->
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!-- ফন্ট দ্রুত লোড করার জন্য আগে থেকেই প্রিলোড (Preload) -->
 <link rel="preload" href="./fonts/plus-jakarta-sans-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="./fonts/plus-jakarta-sans-500.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="./fonts/plus-jakarta-sans-700.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="./fonts/noto-sans-bengali-400-500.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="./fonts/noto-sans-bengali-600-700.woff" as="font" type="font/woff" crossorigin>
 <style>
+/* ==================== ১. ফন্ট ও মূল ডিজাইন (Main CSS) ==================== */
+/* বাংলা ও ইংরেজি ফন্টগুলো fonts/ ফোল্ডার থেকে লোড হচ্ছে */
 @font-face {
   font-family: 'Plus Jakarta Sans';
   font-style: normal;
@@ -4561,6 +4571,7 @@ nav::before, nav button.on .mi { --sf: #EFEFEF; }
 }
 </style>
 <style>
+/* ==================== ২. বাটন, বর্ডার ও কোণার গোলাকৃতি স্টাইল ==================== */
 /* one button style: no borders; focus ring only for keyboard users */
 :is(button:not(.bchk), .dl, .dl:focus-within, .wide-action, .rmode-trigger):not(#_):not(#__):not(#___) { border-color: transparent !important; -webkit-tap-highlight-color: transparent; }
 /* no border width, so the press shade reaches the very edge */
@@ -4572,20 +4583,31 @@ html:not(.kb) :is(button, [role="button"], .dl, .dl *, .rw, .cd):is(:focus, :foc
 header :is(#hg, #hq, #hr):not(#_):not(#__):not(#___):not(#____) { border-radius: 50% !important; }
 </style>
 <script>
+// কীবোর্ড দিয়ে Tab চাপলে ফোকাস রিং দেখাবে, আঙুলে ট্যাপ করলে লুকাবে
 addEventListener('keydown', e => e.key === 'Tab' && document.documentElement.classList.add('kb'), true);
 addEventListener('pointerdown', () => document.documentElement.classList.remove('kb'), true);
 </script>
 </head>
 <body>
+<!-- ==================== অ্যাপের মূল কাঠামো (HTML Body) ==================== -->
+<!-- উপরের হেডার বার: সেটিংস, দোকানের নাম, সিঙ্ক, রিসাইকেল বিন ও রিপোর্ট বাটন -->
 <header><button id="hg" type="button" aria-label="Settings" onclick="hnav()"></button><b id="st"><span id="st-name"></span></b><span id="sy" class="syi" onclick="SY.run()"></span><span id="hx"></span><button id="hq" type="button" aria-label="Recycle Bin" onclick="V={bin:1,p:V};R()"></button><button id="hr" aria-label="Report" title="Report" onclick="rtog()"></button></header>
+<!-- ডেমো মোড চালু থাকলে এখানে নোটিশ দেখাবে -->
 <div id="demo-notice"></div>
+<!-- অ্যাপ লোড হওয়ার সময় সাময়িক স্কেলেটন লোডার -->
 <div id="skel" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<!-- মূল অ্যাপের সব স্ক্রিন (ড্যাশবোর্ড, কাস্টমার, হিসাব) এখানে দেখানো হয় -->
 <div id="app"></div>
+<!-- নিচের নেভিগেশন বার (মেনু বাটনগুলো) -->
 <nav id="nv"></nav>
+<!-- নিচ থেকে উঠে আসা ফর্ম/পপআপ শিট (Bottom Sheet) -->
 <div id="sh"></div>
+<!-- কনফার্মেশন বা অ্যালার্ট ডায়ালগ বক্স -->
 <div id="dg"></div>
 
 <script>
+// ==================== মূল অ্যাপের লজিক (JavaScript) ====================
+// T: ইংরেজি ও বাংলা ভাষার সব লেখার তালিকা (Translation Dictionary)
 const T = {
     en: {
         vall: 'All Customers',
@@ -8760,6 +8782,7 @@ else {
 </script>
 
 <script>
+// ট্যাপ করলে বাটনে হালকা প্রেসার ইফেক্ট দেখানোর কোড
 /* Show the pressed state on quick taps too: hold the action back ~110ms so the color is seen. */
 (function () {
     const SEL = 'button:not(:disabled),.tb-bar,.bk,.collection-main,.rw[onclick]';
@@ -8789,6 +8812,7 @@ else {
 </script>
 
 <script>
+// ইনলাইন ক্যালকুলেটর: টাকার ঘরে সরাসরি যোগ, বিয়োগ, গুণ, ভাগ (+ - × ÷) করার কোড
 /* Inline math (+ - × ÷ and brackets) for every amount / quantity / price field. */
 (function () {
     const AMT = /^(?:[pxyte](?:a|q|u|sp)|gamt|qsamt|cm|ecm|cco|ccl|z[qbs]|k[qbsc]|set[rlkd]|sl_.+_[qp]|.+_sq)$/;
@@ -9093,6 +9117,7 @@ else {
 </script>
 
 <script>
+// কল ও মেসেজ বাটনে চাপ দিয়ে ধরলে ফোনের ডিফল্ট মেনু আসা বন্ধ রাখার কোড
 /* no system long-press menu on the Call / Message buttons */
 document.addEventListener('contextmenu', e => {
     if (e.target.closest && e.target.closest('.cdact'))
@@ -9101,6 +9126,7 @@ document.addEventListener('contextmenu', e => {
 </script>
 
 <script>
+// কোনো কার্ডে ~০.৬ সেকেন্ড চেপে ধরলে এডিট শিট খোলার কোড
 /* hold a card ~0.6 s to open its edit sheet */
 (function () {
     let T1;
@@ -9188,6 +9214,7 @@ document.addEventListener('contextmenu', e => {
 </script>
 
 <script>
+// টেক্সট ঘরে আগে লেখা নাম/আইটেমগুলোর সাজেশন দেখানোর কোড
 /* Suggestions everywhere: every plain text field gets a suggestion row built from everything typed before. */
 (function () {
     const SKIP_ID = /^(set|sy|sq|csq|hsq)/;
